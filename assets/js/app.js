@@ -1,29 +1,15 @@
-/**
- * SCAN GUDANG - by Arya Gunawan
- * assets/js/app.js
- *
- * Logika utama aplikasi: scanner, tampilan hasil,
- * riwayat aktivitas, statistik, dan export CSV.
- */
-
-/* =============================================
-   STATE
-   ============================================= */
+/*STATE*/
 let scanHistory = [];
 let lastScannedCode = null;
 let lastScannedTime = 0;
 
-/* =============================================
-   DOM REFERENCES
-   ============================================= */
+/* DOM REFERENCES*/
 const defaultMessage = document.getElementById('default-message');
 const resultData = document.getElementById('result-data');
 const errorMessage = document.getElementById('error-message');
 const errorText = document.getElementById('error-text');
 
-/* =============================================
-   AUDIO — Beep scanner jernih via Web Audio API
-   ============================================= */
+/*AUDIO — Beep scanner jernih via Web Audio API*/
 function playSuccessBeep() {
     try {
         const AudioCtx = window.AudioContext || window.webkitAudioContext;
