@@ -1,0 +1,124 @@
+#reader {
+    width: 100% !important;
+    border: none !important;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+#reader video {
+    border-radius: 0.75rem;
+    margin: 0 auto !important;
+    max-width: 100% !important;
+    object-fit: cover;
+}
+
+#reader__scan_region {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+#reader__dashboard {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#reader__dashboard_section_csr span {
+    color: #4b5563;
+    font-weight: 600;
+    font-size: 0.875rem;
+    display: block;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+/*Library Swap Link*/
+#reader a#reader__dashboard_section_swaplink {
+    display: inline-block;
+    background-color: #f3f4f6;
+    color: #1f2937;
+    padding: 0.6rem 1.5rem;
+    border-radius: 9999px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+    transition: all 0.2s ease-in-out;
+    margin: 10px auto !important;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+#reader a#reader__dashboard_section_swaplink:hover {
+    background-color: #e5e7eb;
+    color: #111827;
+    transform: translateY(-1px);
+}
+
+/* Library Control Buttons*/
+#reader button {
+    background-color: #2563eb;
+    color: white;
+    padding: 0.6rem 1.5rem;
+    border-radius: 9999px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.875rem;
+    margin: 8px auto !important;
+    display: inline-block;
+    transition: all 0.2s ease-in-out;
+    box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.2);
+}
+
+#reader button:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 8px -1px rgba(37, 99, 235, 0.3);
+}
+
+/*Library File Input */
+#reader input[type="file"] {
+    display: block;
+    width: 90%;
+    max-width: 320px;
+    margin: 15px auto !important;
+    padding: 10px;
+    background: #fafafa;
+    border: 2px dashed #cbd5e1;
+    border-radius: 0.75rem;
+    cursor: pointer;
+    font-size: 0.85rem;
+    color: #4b5563;
+    text-align: center;
+}
+
+#reader input[type="file"]::file-selector-button {
+    background-color: #10b981;
+    color: white;
+    padding: 0.4rem 1rem;
+    border-radius: 9999px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    margin-right: 10px;
+    transition: background-color 0.2s;
+}
+
+#reader input[type="file"]::file-selector-button:hover {
+    background-color: #059669;
+}
+
+/* Highlight flash on scan success */
+.flash-success {
+    background-color: rgba(16, 185, 129, 0.08);
+    transition: background-color 0.4s ease;
+}
